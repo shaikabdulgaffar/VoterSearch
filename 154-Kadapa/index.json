@@ -1,0 +1,32 @@
+{
+    "acName": "154-Kadapa",
+    "totalRows": 236039,
+    "totalChunks": 24,
+    "chunkSize": 10000,
+    "files": [
+        "voters_chunk_1.json",
+        "voters_chunk_2.json",
+        "voters_chunk_3.json",
+        "voters_chunk_4.json",
+        "voters_chunk_5.json",
+        "voters_chunk_6.json",
+        "voters_chunk_7.json",
+        "voters_chunk_8.json",
+        "voters_chunk_9.json",
+        "voters_chunk_10.json",
+        "voters_chunk_11.json",
+        "voters_chunk_12.json",
+        "voters_chunk_13.json",
+        "voters_chunk_14.json",
+        "voters_chunk_15.json",
+        "voters_chunk_16.json",
+        "voters_chunk_17.json",
+        "voters_chunk_18.json",
+        "voters_chunk_19.json",
+        "voters_chunk_20.json",
+        "voters_chunk_21.json",
+        "voters_chunk_22.json",
+        "voters_chunk_23.json",
+        "voters_chunk_24.json"
+    ]
+}

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Kadapa District Voter Search
+    </title>
+
+    <!-- GOOGLE FONT -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- FONT AWESOME -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
+
+    <!-- CSS -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+    <style>
+
+        /* =====================================
+           TOP LEFT LINK BAR
+        ===================================== */
+
+        .top-link-bar{
+
+            position:fixed;
+
+            top:14px;
+
+            left:18px;
+
+            z-index:999;
+        }
+
+        .top-link-bar a{
+
+            display:inline-flex;
+
+            align-items:center;
+
+            gap:7px;
+
+            background:var(--primary);
+
+            color:#fff;
+
+            text-decoration:none;
+
+            font-size:13px;
+
+            font-weight:600;
+
+            padding:7px 14px;
+
+            border-radius:20px;
+
+            box-shadow:0 2px 10px rgba(37,99,235,0.35);
+
+            transition:background 0.25s, transform 0.2s;
+
+            white-space:nowrap;
+        }
+
+        .top-link-bar a:hover{
+
+            background:var(--primary-hover);
+
+            transform:translateY(-1px);
+        }
+
+        @media(max-width:768px){
+
+            .top-link-bar{
+
+                top:10px;
+
+                left:10px;
+            }
+
+            .top-link-bar a{
+
+                font-size:12px;
+
+                padding:6px 11px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ======================================
+         TOP LEFT LINK
+    ======================================= -->
+
+    <div class="top-link-bar">
+
+        <a
+            href="https://shaikabdulgaffar.github.io/KdpVoterSearch/"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+
+            Only 154 Kadapa
+        </a>
+
+    </div>
+
+    <!-- ======================================
+         HEADER
+    ======================================= -->
+
+    <header class="app-header">
+
+        <h1>
+            Kadapa District Voter Search
+        </h1>
+
+        <p class="subtitle">
+            Find the Kadapa District voters by details
+        </p>
+
+    </header>
+
+    <!-- ======================================
+         TOGGLES
+    ======================================= -->
+
+    <section class="top-controls">
+
+        <div class="top-control-field">
+
+            <label for="acSelect">
+                <i class="fa-solid fa-building-columns"></i>
+
+                Select Assembly Constituency:
+            </label>
+
+            <select id="acSelect">
+
+                <option value="">
+                    -- Select AC --
+                </option>
+
+                <option value="150-Kodur">
+                    150 - Kodur
+                </option>
+
+                <option value="151-Rajampet">
+                    151 - Rajampet
+                </option>
+
+                <option value="152-Rayachoty">
+                    152 - Rayachoty
+                </option>
+
+                <option value="153-Lakkireddypalli">
+                    153 - Lakkireddypalli
+                </option>
+
+                <option value="154-Kadapa">
+                    154 - Kadapa
+                </option>
+
+                <option value="155-Badvel(SC)">
+                    155 - Badvel
+                </option>
+
+                <option value="156-Mydukur">
+                    156 - Mydukur
+                </option>
+
+                <option value="157-Proddatur">
+                    157 - Proddatur
+                </option>
+
+                <option value="158-Jammalamadugu">
+                    158 - Jammalamadugu
+                </option>
+
+                <option value="159-Kamalapuram">
+                    159 - Kamalapuram
+                </option>
+
+                <option value="160-Pulivendula">
+                    160 - Pulivendula
+                </option>
+
+            </select>
+
+        </div>
+
+        <!-- DARK MODE -->
+
+        <div class="toggle-group">
+
+            <span>
+                Light
+            </span>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="themeToggle"
+                >
+
+                <span class="slider"></span>
+
+            </label>
+
+            <span>
+                Dark
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- ======================================
+         MAIN CONTAINER
+    ======================================= -->
+
+    <main class="container">
+
+        <section class="search-card">
+
+            <!-- ==============================
+                 ROW 1
+            =============================== -->
+
+            <div class="search-row">
+
+                <input
+                    type="text"
+                    id="partNoInput"
+                    placeholder="Part No."
+                >
+
+                <input
+                    type="text"
+                    id="serialNoInput"
+                    placeholder="Serial No."
+                >
+
+                <input
+                    type="text"
+                    id="voterIdInput"
+                    placeholder="Voter ID"
+                >
+
+            </div>
+
+            <!-- ==============================
+                 ROW 2
+            =============================== -->
+
+            <div class="search-row">
+
+                <input
+                    type="text"
+                    id="houseNoInput"
+                    placeholder="House No."
+                >
+
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="Name"
+                >
+
+                <input
+                    type="text"
+                    id="relativeNameInput"
+                    placeholder="Relative Name"
+                >
+
+            </div>
+
+            <!-- ==============================
+                 ROW 3
+            =============================== -->
+
+            <div class="search-row button-row">
+
+                <button
+                    id="clearBtn"
+                    class="btn secondary"
+                >
+                    <i class="fa-solid fa-eraser"></i>
+
+                    Clear
+                </button>
+
+                <button
+                    id="searchBtn"
+                    class="btn primary"
+                >
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    Search
+                </button>
+
+            </div>
+
+            <!-- STATUS -->
+
+            <div
+                id="status"
+                class="status"
+            ></div>
+
+        </section>
+
+        <!-- RESULTS -->
+
+        <div id="results"></div>
+
+    </main>
+
+    <!-- ======================================
+         FUSE JS
+    ======================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
+
+    <!-- APP JS -->
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

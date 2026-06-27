@@ -1,0 +1,22 @@
+{
+    "acName": "151-Rajampet",
+    "totalRows": 132583,
+    "totalChunks": 14,
+    "chunkSize": 10000,
+    "files": [
+        "voters_chunk_1.json",
+        "voters_chunk_2.json",
+        "voters_chunk_3.json",
+        "voters_chunk_4.json",
+        "voters_chunk_5.json",
+        "voters_chunk_6.json",
+        "voters_chunk_7.json",
+        "voters_chunk_8.json",
+        "voters_chunk_9.json",
+        "voters_chunk_10.json",
+        "voters_chunk_11.json",
+        "voters_chunk_12.json",
+        "voters_chunk_13.json",
+        "voters_chunk_14.json"
+    ]
+}

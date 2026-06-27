@@ -1,0 +1,715 @@
+/* =========================================
+   RESET
+========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* =========================================
+   ROOT VARIABLES
+========================================= */
+
+:root{
+
+    --bg:#f4f7fb;
+
+    --card:#ffffff;
+
+    --text:#111827;
+
+    --muted:#6b7280;
+
+    --border:#e5e7eb;
+
+    --primary:#2563eb;
+
+    --primary-hover:#1d4ed8;
+
+    --shadow:
+        0 10px 25px rgba(0,0,0,0.06);
+
+    --radius:14px;
+}
+
+/* =========================================
+   DARK THEME
+========================================= */
+
+body.dark{
+
+    --bg:#0b1220;
+
+    --card:#111827;
+
+    --text:#f9fafb;
+
+    --muted:#9ca3af;
+
+    --border:#253046;
+
+    --primary:#3b82f6;
+
+    --primary-hover:#2563eb;
+
+    --shadow:
+        0 10px 25px rgba(0,0,0,0.45);
+}
+
+/* =========================================
+   BODY
+========================================= */
+
+body{
+
+    font-family:
+        'Inter',
+        Arial,
+        sans-serif;
+
+    background:var(--bg);
+
+    color:var(--text);
+
+    padding:24px;
+
+    transition:0.3s;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.app-header{
+
+    text-align:center;
+
+    margin-bottom:30px;
+}
+
+.app-header h1{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+    color:var(--text);
+}
+
+.subtitle{
+
+    color:var(--muted);
+
+    font-size:16px;
+}
+
+/* =========================================
+   TOP CONTROLS
+========================================= */
+
+.top-controls{
+
+    display:flex;
+
+    justify-content:flex-start;
+
+    align-items:center;
+
+    max-width:1200px;
+
+    margin:auto;
+
+    margin-bottom:20px;
+
+    gap:20px;
+
+    flex-wrap:nowrap;
+}
+
+.top-controls > *{
+
+    flex:0 0 auto;
+}
+
+.top-control-field{
+
+    display:flex;
+
+    flex-direction:row;
+
+    align-items:center;
+
+    justify-content:flex-start;
+
+    gap:10px;
+
+    width:auto;
+
+    margin-right:auto;
+}
+
+.top-control-field label{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:var(--text);
+
+    white-space:nowrap;
+}
+
+.top-control-field select{
+
+    width:auto;
+
+    min-width:240px;
+
+    max-width:280px;
+
+    padding:12px 14px;
+}
+
+/* =========================================
+   TOGGLE GROUP
+========================================= */
+
+.toggle-group{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    color:var(--text);
+
+    font-size:15px;
+
+    font-weight:600;
+
+    white-space:nowrap;
+
+    margin-left:auto;
+}
+
+/* =========================================
+   SWITCH
+========================================= */
+
+.switch{
+
+    position:relative;
+
+    display:inline-block;
+
+    width:52px;
+
+    height:28px;
+}
+
+.switch input{
+
+    opacity:0;
+
+    width:0;
+
+    height:0;
+}
+
+.slider{
+
+    position:absolute;
+
+    cursor:pointer;
+
+    top:0;
+
+    left:0;
+
+    right:0;
+
+    bottom:0;
+
+    background:#cbd5e1;
+
+    transition:.3s;
+
+    border-radius:50px;
+}
+
+.slider:before{
+
+    position:absolute;
+
+    content:"";
+
+    height:22px;
+
+    width:22px;
+
+    left:3px;
+
+    bottom:3px;
+
+    background:white;
+
+    transition:.3s;
+
+    border-radius:50%;
+}
+
+input:checked + .slider{
+
+    background:var(--primary);
+}
+
+input:checked + .slider:before{
+
+    transform:translateX(24px);
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container{
+
+    max-width:1200px;
+
+    margin:auto;
+}
+
+/* =========================================
+   SEARCH CARD
+========================================= */
+
+.search-card{
+
+    background:var(--card);
+
+    border-radius:var(--radius);
+
+    padding:24px;
+
+    box-shadow:var(--shadow);
+
+    margin-bottom:24px;
+}
+
+/* =========================================
+   FIELD GROUP
+========================================= */
+
+.field-group{
+
+    margin-bottom:20px;
+}
+
+.field-group label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:var(--text);
+}
+
+/* =========================================
+   SELECT
+========================================= */
+
+select{
+
+    width:100%;
+
+    padding:14px 16px;
+
+    border-radius:12px;
+
+    border:1px solid var(--border);
+
+    background:var(--card);
+
+    color:var(--text);
+
+    font-size:15px;
+
+    outline:none;
+}
+
+select:focus{
+
+    border-color:var(--primary);
+}
+
+/* =========================================
+   SEARCH ROWS
+========================================= */
+
+.search-row{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr 1fr;
+
+    gap:16px;
+
+    margin-bottom:16px;
+}
+
+.button-row{
+
+    grid-template-columns:1fr 1fr;
+}
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.search-row input{
+
+    width:100%;
+
+    padding:14px 16px;
+
+    border-radius:12px;
+
+    border:1px solid var(--border);
+
+    background:var(--card);
+
+    color:var(--text);
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:0.3s;
+}
+
+.search-row input:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:
+        0 0 0 3px rgba(37,99,235,0.1);
+}
+
+.search-row input::placeholder{
+
+    color:var(--muted);
+}
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.btn{
+
+    width:100%;
+
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+}
+
+/* PRIMARY BUTTON */
+
+.primary{
+
+    background:var(--primary);
+
+    color:white;
+}
+
+.primary:hover{
+
+    background:var(--primary-hover);
+}
+
+/* SECONDARY BUTTON */
+
+.secondary{
+
+    background:#ef4444;
+
+    color:white;
+}
+
+.secondary:hover{
+
+    background:#dc2626;
+}
+
+/* =========================================
+   STATUS
+========================================= */
+
+.status{
+
+    margin-top:10px;
+
+    text-align:center;
+
+    font-size:15px;
+
+    font-weight:600;
+
+    color:var(--muted);
+}
+
+/* =========================================
+   TABLE CONTAINER
+========================================= */
+
+.table-container{
+
+    overflow-x:auto;
+
+    background:var(--card);
+
+    border-radius:var(--radius);
+
+    box-shadow:var(--shadow);
+
+    padding:12px;
+}
+
+/* =========================================
+   TABLE
+========================================= */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    min-width:1300px;
+}
+
+/* =========================================
+   TABLE HEADER
+========================================= */
+
+thead{
+
+    background:var(--primary);
+
+    color:white;
+}
+
+thead th{
+
+    padding:14px;
+
+    text-align:left;
+
+    font-size:14px;
+
+    font-weight:700;
+
+    white-space:nowrap;
+}
+
+/* =========================================
+   TABLE BODY
+========================================= */
+
+tbody td{
+
+    padding:13px 14px;
+
+    border-bottom:
+        1px solid var(--border);
+
+    font-size:14px;
+
+    color:var(--text);
+}
+
+/* ALTERNATE ROWS */
+
+tbody tr:nth-child(even){
+
+    background:
+        rgba(0,0,0,0.02);
+}
+
+/* HOVER */
+
+tbody tr:hover{
+
+    background:
+        rgba(37,99,235,0.08);
+}
+
+/* =========================================
+   NO DATA
+========================================= */
+
+.no-data{
+
+    background:var(--card);
+
+    border-radius:var(--radius);
+
+    padding:30px;
+
+    text-align:center;
+
+    color:var(--muted);
+
+    box-shadow:var(--shadow);
+}
+
+/* =========================================
+   SCROLLBAR
+========================================= */
+
+.table-container::-webkit-scrollbar{
+
+    height:10px;
+}
+
+.table-container::-webkit-scrollbar-track{
+
+    background:#e5e7eb;
+}
+
+.table-container::-webkit-scrollbar-thumb{
+
+    background:#9ca3af;
+
+    border-radius:20px;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media(max-width:768px){
+
+    body{
+
+        padding:14px;
+    }
+
+    .app-header h1{
+
+        font-size:24px;
+    }
+
+    .subtitle{
+
+        font-size:14px;
+    }
+
+    .top-controls{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        flex-wrap:wrap;
+    }
+
+    .top-control-field{
+
+        width:100%;
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+    }
+
+    .top-control-field select{
+
+        width:100%;
+
+        min-width:0;
+
+        max-width:none;
+
+        padding-right:44px;
+
+        appearance:none;
+
+        -webkit-appearance:none;
+
+        -moz-appearance:none;
+    }
+    .search-row{
+
+        grid-template-columns:1fr;
+    }
+
+    .select-shell{
+
+        position:relative;
+
+        display:inline-flex;
+    }
+
+    .select-shell::after{
+
+        content:"\f078";
+
+        font-family:"Font Awesome 6 Free";
+
+        font-weight:900;
+
+        position:absolute;
+
+        right:14px;
+
+        top:50%;
+
+        transform:translateY(-50%);
+
+        color:var(--muted);
+
+        pointer-events:none;
+
+        font-size:13px;
+    }
+    table{
+
+        min-width:1100px;
+    }
+
+    thead th,
+    tbody td{
+
+        font-size:13px;
+
+        padding:10px;
+    }
+}
