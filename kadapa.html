@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        154 Kadapa
+    </title>
+
+    <!-- GOOGLE FONT -->
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- FONT AWESOME -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    >
+
+    <!-- CSS -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+</head>
+
+<body>
+    <!-- ======================================
+         HEADER
+    ======================================= -->
+
+    <header class="app-header">
+
+        <a
+            href="index.html"
+            id="backHomeLink"
+            class="home-link"
+        >
+            <i class="fa-solid fa-arrow-left"></i>
+
+            Home
+        </a>
+
+        <h1>
+            154 Kadapa
+        </h1>
+
+        <p class="subtitle">
+            Find the Kadapa District voters by details
+        </p>
+
+    </header>
+
+    <!-- ======================================
+         TOGGLES
+    ======================================= -->
+
+    <section class="top-controls">
+
+        <!-- DARK MODE -->
+
+        <div class="toggle-group">
+
+            <span>
+                Light
+            </span>
+
+            <label class="switch">
+
+                <input
+                    type="checkbox"
+                    id="themeToggle"
+                >
+
+                <span class="slider"></span>
+
+            </label>
+
+            <span>
+                Dark
+            </span>
+
+        </div>
+
+    </section>
+
+    <!-- ======================================
+         MAIN CONTAINER
+    ======================================= -->
+
+    <main class="container">
+
+        <section class="search-card">
+
+            <!-- ==============================
+                 ROW 1
+            =============================== -->
+
+            <div class="search-row two-col">
+
+                <input
+                    type="text"
+                    id="partNoInput"
+                    placeholder="Part No."
+                >
+
+                <input
+                    type="text"
+                    id="serialNoInput"
+                    placeholder="Serial No."
+                >
+
+            </div>
+
+            <!-- ==============================
+                 ROW 2
+            =============================== -->
+
+            <div class="search-row two-col">
+
+                <input
+                    type="text"
+                    id="voterIdInput"
+                    placeholder="Voter ID"
+                >
+
+                <input
+                    type="text"
+                    id="houseNoInput"
+                    placeholder="House No."
+                >
+
+            </div>
+
+            <!-- ==============================
+                 ROW 3
+            =============================== -->
+
+            <div class="search-row button-row">
+
+                <button
+                    id="clearBtn"
+                    class="btn secondary"
+                >
+                    <i class="fa-solid fa-eraser"></i>
+
+                    Clear
+                </button>
+
+                <button
+                    id="searchBtn"
+                    class="btn primary"
+                >
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    Search
+                </button>
+
+            </div>
+
+            <!-- STATUS -->
+
+            <div
+                id="status"
+                class="status"
+            ></div>
+
+        </section>
+
+        <!-- RESULTS -->
+
+        <div id="results"></div>
+
+    </main>
+
+    <!-- ======================================
+         FUSE JS
+    ======================================= -->
+
+    <script src="https://cdn.jsdelivr.net/npm/fuse.js@7.0.0"></script>
+
+    <!-- APP JS -->
+
+    <script src="kadapa.js"></script>
+
+</body>
+
+</html>
